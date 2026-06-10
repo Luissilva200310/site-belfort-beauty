@@ -13,7 +13,8 @@ Publico principal: mulheres em Sao Luis que querem sobrancelhas/labios/cilios co
 ## Stack e Como Abrir
 
 - Nao ha `package.json`, build tool ou servidor configurado.
-- O site principal e o arquivo `Belfort Beauty.html`.
+- O arquivo de publicacao recomendado para hospedagem e `index.html`.
+- `Belfort Beauty.html` permanece como a versao original/nome de trabalho da pagina.
 - Pode ser aberto diretamente no navegador ou servido por um servidor estatico simples.
 - Dependencias externas carregadas por CDN:
   - Google Fonts: `Cormorant Garamond` e `Jost`.
@@ -22,7 +23,8 @@ Publico principal: mulheres em Sao Luis que querem sobrancelhas/labios/cilios co
 
 ## Arquivos Principais
 
-- `Belfort Beauty.html`: estrutura completa da landing page, conteudo, secoes, CTAs, scripts inline e configuracao do painel de tweaks.
+- `index.html`: arquivo pronto para publicar na Hostinger/public_html.
+- `Belfort Beauty.html`: copia de trabalho da landing page, com o mesmo conteudo do `index.html`.
 - `styles.css`: estilo visual, tokens, layout responsivo, hero, cards, galeria, footer e botao flutuante do WhatsApp.
 - `image-slot.js`: custom element `<image-slot>` para slots de imagem editaveis. Permite drag/drop, crop/reframe e persistencia via `.image-slots.state.json` quando existe `window.omelette.writeFile`.
 - `tweaks-panel.jsx`: painel React reutilizavel para alternar variacoes da pagina em modo de edicao.
