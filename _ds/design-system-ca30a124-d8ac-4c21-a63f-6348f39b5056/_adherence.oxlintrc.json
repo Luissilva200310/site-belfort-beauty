@@ -1,0 +1,146 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "export/src/**",
+              "image-slot.js"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Cormorant Garamond|Montserrat))/i]",
+        "message": "Font not provided by the design system. Available: Cormorant Garamond, Montserrat."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {},
+    "tokens": [
+      "--border-default",
+      "--font-body",
+      "--font-display",
+      "--is-bg",
+      "--is-border",
+      "--is-fg",
+      "--islot-bg",
+      "--islot-border",
+      "--islot-fg",
+      "--max-container",
+      "--max-copy",
+      "--pc-cream",
+      "--pc-cream-dark",
+      "--pc-green-dark",
+      "--pc-green-deep",
+      "--pc-green-mid",
+      "--pc-page",
+      "--pc-sage",
+      "--pc-terra",
+      "--pc-terra-light",
+      "--pc-text-dark",
+      "--pc-text-light",
+      "--pc-text-mid",
+      "--pc-white",
+      "--radius-full",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-pill",
+      "--radius-sm",
+      "--radius-xl",
+      "--sp-1",
+      "--sp-10",
+      "--sp-12",
+      "--sp-16",
+      "--sp-2",
+      "--sp-20",
+      "--sp-24",
+      "--sp-3",
+      "--sp-4",
+      "--sp-6",
+      "--sp-8"
+    ],
+    "tokenKinds": {
+      "--pc-green-dark": "color",
+      "--pc-green-deep": "color",
+      "--pc-green-mid": "color",
+      "--pc-terra": "color",
+      "--pc-terra-light": "color",
+      "--pc-cream": "color",
+      "--pc-cream-dark": "color",
+      "--pc-sage": "color",
+      "--pc-white": "color",
+      "--pc-text-dark": "font",
+      "--pc-text-mid": "font",
+      "--pc-text-light": "font",
+      "--pc-page": "color",
+      "--font-display": "font",
+      "--font-body": "font",
+      "--sp-1": "spacing",
+      "--sp-2": "spacing",
+      "--sp-3": "spacing",
+      "--sp-4": "spacing",
+      "--sp-6": "spacing",
+      "--sp-8": "spacing",
+      "--sp-10": "spacing",
+      "--sp-12": "spacing",
+      "--sp-16": "spacing",
+      "--sp-20": "spacing",
+      "--sp-24": "spacing",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-lg": "radius",
+      "--radius-xl": "radius",
+      "--radius-pill": "radius",
+      "--radius-full": "radius",
+      "--max-container": "spacing",
+      "--max-copy": "spacing",
+      "--border-default": "other",
+      "--is-bg": "color",
+      "--is-fg": "color",
+      "--is-border": "other",
+      "--islot-bg": "color",
+      "--islot-fg": "color",
+      "--islot-border": "other"
+    },
+    "fontFamilies": [
+      "Cormorant Garamond",
+      "Montserrat"
+    ]
+  }
+}
